@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-GB" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Chess Club Chairperson — play international chess and Chinese chess (Xiangqi) in your browser, against the computer, a friend, or watch two AIs play each other." />
+  <meta property="og:title" content="Chess Club Chairperson — Chess &amp; Xiangqi" />
+  <meta property="og:description" content="Play international chess and Chinese chess (Xiangqi) in your browser. Full legal rules, AI opponent at three levels, two-player mode, AI vs AI demo. No account, no downloads, works offline." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Chess Club Chairperson — Chess &amp; Xiangqi" />
+  <meta name="twitter:description" content="Play chess and Xiangqi in your browser. Full legal rules, AI opponent, two-player mode, AI vs AI demo. No account, works offline." />
+  <meta name="theme-color" content="#1d6f5c" />
+  <title>Chess Club Chairperson — Chess &amp; Xiangqi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">Chess Club Chairperson</a></h1>
+    <nav aria-label="Main navigation">
+      <a href="chess.html">Chess</a>
+      <a href="xiangqi.html">Xiangqi</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">🌙 Dark</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Two games, one board room</h2>
+      <p class="lead">
+        Play international chess and Chinese chess (Xiangqi) right here in your
+        browser. No account, no downloads, nothing leaves your device.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="chess.html">Play chess</a>
+        <a class="btn btn-primary btn-lg" href="xiangqi.html">Play Xiangqi</a>
+        <a class="btn btn-lg" href="chess.html?mode=demo">Watch two AIs play</a>
+      </div>
+      <p class="proof">Full legal rules &middot; 28 engine tests passing &middot; chess perft(3) = 8902 &middot; Works offline</p>
+    </section>
+
+    <div class="game-cards">
+      <article class="game-card featured">
+        <p class="tag">Start here</p>
+        <div class="preview" aria-hidden="true">♔ ♕ ♖ ♗ ♘ ♙</div>
+        <h2>International Chess</h2>
+        <p>
+          The classic 8×8 game. Full legal rules: castling, en passant,
+          promotion, check, checkmate and stalemate, with a computer opponent
+          at three strengths.
+        </p>
+        <a class="btn btn-primary" href="chess.html">Play chess</a>
+      </article>
+
+      <article class="game-card">
+        <div class="preview" aria-hidden="true">帥 仕 相 傌 俥 炮 兵</div>
+        <h2>Chinese Chess — Xiangqi</h2>
+        <p>
+          The 9×10 game of generals, cannons and the river. Full rules:
+          palace confinement, the horse leg, the elephant's eye, cannon
+          captures over a screen, and the flying general.
+        </p>
+        <a class="btn btn-primary" href="xiangqi.html">Play Xiangqi</a>
+      </article>
+
+      <article class="game-card">
+        <div class="preview" aria-hidden="true">♔ vs ♚</div>
+        <h2>Watch two AIs play</h2>
+        <p>
+          Sit back while two computer players take on each other, at 1, 2, 4
+          or 20 actions per second. The fastest way to see the engines think.
+        </p>
+        <div class="button-row">
+          <a class="btn btn-primary" href="chess.html?mode=demo">Chess demo</a>
+          <a class="btn" href="xiangqi.html?mode=demo">Xiangqi demo</a>
+        </div>
+      </article>
+    </div>
+
+    <details class="how-it-works">
+      <summary>How it works</summary>
+      <ul>
+        <li><strong>Against the computer:</strong> pick a side (White/Red, Black, or random) and a difficulty — Easy, Medium or Hard.</li>
+        <li><strong>Two players:</strong> share the board and pass it back and forth; flip the point of view whenever you like.</li>
+        <li><strong>AI vs AI demo:</strong> the two computer players take turns at 1, 2, 4 or 20 actions per second — the speed selector from the old autoplay board, kept for exactly this.</li>
+        <li><strong>Light and dark:</strong> use the theme button at the top right; your choice is remembered on this device.</li>
+      </ul>
+      <p class="lead">
+        The engines are plain JavaScript with no dependencies, and the move
+        generator is verified against known perft counts (chess: 20 / 400 / 8902
+        for depths 1–3). See the README for the rules notes and how to run the tests.
+      </p>
+    </details>
+  </main>
+
+  <footer><a href="chess.html">Play chess</a> &middot; <a href="xiangqi.html">Play Xiangqi</a> — built for the love of the game.</footer>
+
+  <script src="js/common.js"></script>
+</body>
+</html>
