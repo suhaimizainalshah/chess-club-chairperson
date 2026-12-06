@@ -42,6 +42,21 @@
     });
   }
 
+  // Register the service worker so the games can be installed on a phone
+  // and played offline. Only on https or localhost: service workers do
+  // not exist on file://, and opening the files from disk keeps working
+  // as before without one.
+  function registerServiceWorker() {
+    if (!('serviceWorker' in navigator)) return;
+    var host = window.location.hostname;
+    var ok = window.location.protocol === 'https:'
+      || host === 'localhost' || host === '127.0.0.1';
+    if (!ok) return;
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () { /* offline install is a bonus, not a requirement */ });
+    });
+  }
+
   // Small DOM helpers shared by the game UIs.
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -63,6 +78,7 @@
   } else {
     initTheme();
   }
+  registerServiceWorker();
 
   window.Common = { el: el, $: $, $$: $$, toggleTheme: toggleTheme, currentTheme: currentTheme };
 })();

@@ -9,6 +9,19 @@ runs locally, offline, from a static folder. The landing page leads with the
 two Play buttons, and the AI vs AI demo is one click away
 (`chess.html?mode=demo`, `xiangqi.html?mode=demo`).
 
+## Install on a phone and play offline
+
+The site is an installable web app. Once it is on GitHub Pages:
+
+- **Android (Chrome):** open the site, tap the menu, then **Install app**
+  (or **Add to Home Screen**). It opens full-screen, like a normal app.
+- **iPhone (Safari):** tap Share, then **Add to Home Screen**. iOS has no
+  automatic install prompt, so this is the manual route.
+- Once installed, it works with no connection at all: the first visit
+  saves every file on the phone, and the games, the AI and your theme
+  choice all run locally from then on. There is no server to reach, no
+  account, and nothing is sent anywhere.
+
 ## Run it
 
 ```bash
@@ -34,7 +47,11 @@ index.html            Landing page with the two game cards
 chess.html            International chess page
 xiangqi.html          Xiangqi page
 styles.css            Shared design system (light and dark themes)
-js/common.js          Theme toggle + small shared helpers
+manifest.webmanifest  Installable web app details (name, colours, icons)
+sw.js                 Service worker: caches the whole app for offline play
+icons/icon-192.png    App icon, 192×192
+icons/icon-512.png    App icon, 512×512 (maskable)
+js/common.js          Theme toggle + small shared helpers + service worker registration
 js/chess-engine.js    Pure chess logic (ES module, no DOM)
 js/chess-ui.js        Chess board UI
 js/xiangqi-engine.js  Pure Xiangqi logic (ES module, no DOM)
