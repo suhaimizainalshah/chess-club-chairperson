@@ -149,3 +149,8 @@ console.log(Chess.perft(3)); // 8902
   is the point.
 - Pieces are drawn with Unicode glyphs (chess) and traditional characters
   (Xiangqi). No images are bundled and nothing is fetched from the web.
+
+## Licence
+
+MIT — see [LICENSE](LICENSE). You are welcome to copy, adapt and share this
+project, provided you keep the copyright and licence notices.
