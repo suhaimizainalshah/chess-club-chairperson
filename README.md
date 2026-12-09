@@ -21,6 +21,9 @@ The site is an installable web app. Once it is on GitHub Pages:
   saves every file on the phone, and the games, the AI and your theme
   choice all run locally from then on. There is no server to reach, no
   account, and nothing is sent anywhere.
+- Deep links work offline too: `chess.html?mode=demo`,
+  `chess.html?mode=ai&difficulty=hard&side=b` and the other links in this
+  README open the cached game page even with no connection.
 
 ## Run it
 
@@ -48,7 +51,7 @@ chess.html            International chess page
 xiangqi.html          Xiangqi page
 styles.css            Shared design system (light and dark themes)
 manifest.webmanifest  Installable web app details (name, colours, icons)
-sw.js                 Service worker: caches the whole app for offline play
+sw.js                 Service worker: caches the whole app for offline play (deep links included)
 icons/icon-192.png    App icon, 192×192
 icons/icon-512.png    App icon, 512×512 (maskable)
 js/common.js          Theme toggle + small shared helpers + service worker registration
